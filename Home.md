@@ -8,14 +8,14 @@ Initially, I'm looking at using coloured blobs in the corner of the whiteboard t
 
 ## Resources
 ### Identifying coloured blobs in an image
-https://en.wikipedia.org/wiki/Blob_detection
-https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/blob_detection/
-http://jeffkreeftmeijer.com/2011/pure-ruby-colored-blob-detection/
-http://blog.acipo.com/blob-detection-js/
+* https://en.wikipedia.org/wiki/Blob_detection
+* https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/blob_detection/
+* http://jeffkreeftmeijer.com/2011/pure-ruby-colored-blob-detection/
+* http://blog.acipo.com/blob-detection-js/
 
 ### Perspective correction
 
 
 ### Prior art
-http://www.fmwconcepts.com/imagemagick/whiteboard/
-http://www.shutterstock.com/blog/an-app-that-turns-your-webcam-into-a-whiteboard
+* http://www.fmwconcepts.com/imagemagick/whiteboard/
+* http://www.shutterstock.com/blog/an-app-that-turns-your-webcam-into-a-whiteboard
